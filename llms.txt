@@ -1,0 +1,76 @@
+# Winston's Chimney Service
+
+> Chimney, fireplace and masonry contractor serving Northern Virginia, parts of Maryland and Washington, DC since 1978. CSIA-certified technicians; Class A contractor in VA, MD and DC.
+
+## Key facts
+- Founded: 1978
+- Phone: 571-866-9730
+- Email: info@winstonsservices.com
+- Hours: Monday to Friday, 8 AM to 5 PM
+- Manassas office: 11301 Industrial Road, Manassas, VA 20109 (phone 571-866-9730)
+- Arlington office: 4250 Fairfax Dr Suite 600, Arlington, VA 22201 (phone 703-379-5006)
+- Washington, DC office: 1101 Pennsylvania Avenue NW, Washington, DC 20004 (phone 571-866-9730)
+- Licenses: Virginia #2705113496A; Maryland #102224; District of Columbia #70106886
+- Owner and president: Charles (Chuck) Hall, President of the Virginia Association of Chimney and Hearth Professionals; Board of Directors, CSIA
+- Technician certifications: CSIA Chimney Sweeping-Certified; F.I.R.E. Inspector-Certified; F.I.R.E. Chimney Technician-Certified
+- Memberships: Chimney Safety Institute of America (CSIA); National Chimney Sweep Guild (NCSG); National Fire Protection Association (NFPA); International Code Council (ICC)
+- Social: Facebook https://www.facebook.com/winstonschimney; Instagram https://www.instagram.com/winstonschimneyservices/; X https://x.com/winstonschimney
+
+## Services
+- Chimney and fireplace inspections: Annual inspections keep your system running safer and more efficiently every burning season. Our certified techs spot damage and buildup before it gets worse and puts your household at risk. We offer all three inspection levels recommended by the CSIA and NFPA.
+- Chimney and fireplace sweeping: If creosote or debris builds up in your flue, the system cannot vent properly and smoke and gas can back up into your home. Our sweeps get everything out, so you do not face hazards like fires or gas leaks.
+- Masonry repair: Well-kept masonry adds beauty and structural strength; neglected masonry lowers your home’s value. We have been repairing chimneys in this area since 1978, and our masons will find the right fix fast.
+- Chimney and fireplace restoration: From grand old buildings to historic homes, we restore fireplaces and chimneys to their former glory, starting with a thorough inspection inside and out. Restoration improves safety, boosts efficiency, adds home value and prevents further damage.
+- Fireplace and stove installation: Ready for something new? We install gas inserts, wood stoves, prefabricated fireplaces and more, in a range of fuel types, and get it right from the beginning so you can enjoy your fires for years.
+- Gas fireplace service: Faulty pilot lights, strange odors, inconsistent heat output: our technicians diagnose and fix gas fireplace problems quickly and safely. Gas burns cleaner than wood, but it still needs a service every year.
+- Commercial chimney services: Specialised chimney services for property managers, general contractors, homeowners’ associations, and local, state and federal governments, with scheduled maintenance plans and detailed reports for audits and inspections.
+- Tankless water heaters: Endless hot water, better energy efficiency and no waiting for water to heat up. We install tankless water heaters professionally.
+
+## Inspection levels
+- Level 1 (Annual check, nothing has changed): A basic overview of the readily accessible parts of your chimney, to spot damage or harmful buildup. Right for a yearly service visit when you have not changed, and do not plan to change, your heating appliance.
+- Level 2 (Buying, selling or changing your system): Everything in Level 1 plus a video camera inspection of the chimney interior. Required when you change your system or appliance and on the sale or transfer of a property; suggested after a malfunction or a chimney fire.
+- Level 3 (A hidden hazard was found): Only after a Level 1 or 2 inspection points to a hazard in concealed parts of the chimney and flue. It can involve removing portions of the chimney or building structure to reach them.
+
+## Service area
+Northern Virginia, parts of Maryland and the Washington, DC metro, with trucks running in the areas we serve every day. Residential and commercial accounts welcome.
+- Fairfax County: Alexandria, Annandale, Burke, Centreville, Chantilly, Clifton, Dunn Loring, Fairfax, Fairfax Station, Falls Church, Fort Belvoir, Great Falls, Greenway, Herndon, Lorton, McLean, Merrifield, Mount Vernon, Newington, Oakton, Reston, Springfield, Vienna, West McLean
+- Prince William County: Manassas, Bristow, Catharpin, Dumfries, Gainesville, Haymarket, Nokesville, Occoquan, Quantico, Triangle, Woodbridge
+- Arlington and the District: Arlington, Washington, DC
+- And further out: Leesburg, Middleburg, Orange, Warrenton, Winchester
+
+## FAQ
+### How often should my chimney be inspected?
+At least once a year. NFPA standard 211 says chimneys, fireplaces and vents shall be inspected at least once a year for soundness, freedom from deposits and correct clearances, with cleaning, maintenance and repairs done if necessary.
+
+### Why does my chimney need to be cleaned?
+Every fire sends small flammable particles up the chimney with the smoke. If they are not removed, they build up on the chimney walls and can cause a chimney fire, which can crack the liner and let flames reach the walls and roof.
+
+### Should my chimney be checked even if I heat with gas?
+Yes. Gas burns clean, but a gas appliance and chimney can still have blockages or other problems, so an annual inspection is a must whatever the fuel.
+
+### Which level of chimney inspection do I need?
+Level 1 for a yearly check when nothing has changed. Level 2, which adds a video camera inspection, when you change your system or appliance, sell or transfer the property, or after a malfunction or chimney fire. Level 3 only when a Level 1 or 2 inspection finds a hazard in concealed parts of the chimney.
+
+### Why do I need a chimney cap?
+A cap keeps rain, birds, leaves, squirrels, insects and other things out of your chimney, where animals and moisture can cause serious damage and raise health and safety risks.
+
+### Why is my fireplace smoking?
+Common causes are creosote, nesting material or another flue blockage (have the chimney cleaned), a closed damper, a flue that is too small for the fireplace (a Smoke Guard or draft induction fan can help), or a chimney that is too short, which we can extend.
+
+### What should I do if I have a chimney fire?
+Call the fire department, get everyone out of the house, and do not use the appliance again until it has been professionally inspected and approved for safe use.
+
+### What areas do you serve?
+Northern Virginia, parts of Maryland and Washington, DC, including Fairfax, Arlington and Prince William counties. Our offices are in Manassas, Arlington and Washington, DC.
+
+### What are your hours?
+Monday to Friday, 8 AM to 5 PM.
+
+### Do you offer financing?
+Yes. Financing is available on approved credit, including a 12-month same-as-cash offer. Ask about it when you book.
+
+### Do you work on commercial properties?
+Yes. We work with property managers, general contractors, homeowners’ associations, and local, state and federal government facilities.
+
+## Book
+Call 571-866-9730 or use the appointment form at https://jhhemal.github.io/winstons-chimney-service-preview/#book
